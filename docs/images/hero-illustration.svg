@@ -1,17 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Portfolio illustration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of an API gateway hub connecting distributed cloud services">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#e8f1ff"/>
-      <stop offset="100%" stop-color="#ffffff"/>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#c084fc"/>
     </linearGradient>
   </defs>
-  <rect width="800" height="600" rx="32" fill="url(#bg)" />
-  <rect x="120" y="120" width="560" height="320" rx="24" fill="#ffffff" stroke="#dbeafe" stroke-width="4"/>
-  <circle cx="220" cy="230" r="38" fill="#2563eb" opacity="0.9" />
-  <rect x="300" y="180" width="280" height="24" rx="12" fill="#2563eb" />
-  <rect x="300" y="220" width="220" height="18" rx="9" fill="#93c5fd" />
-  <rect x="300" y="260" width="260" height="18" rx="9" fill="#93c5fd" />
-  <rect x="300" y="300" width="180" height="18" rx="9" fill="#93c5fd" />
-  <rect x="160" y="470" width="480" height="18" rx="9" fill="#e2e8f0" />
-  <rect x="160" y="510" width="320" height="18" rx="9" fill="#e2e8f0" />
+
+  <rect x="120" y="120" width="560" height="320" rx="28" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1.5"/>
+
+  <g fill="#ffffff" opacity="0.3">
+    <circle cx="160" cy="160" r="1.5"/>
+    <circle cx="400" cy="150" r="1.5"/>
+    <circle cx="628" cy="152" r="1.5"/>
+    <circle cx="648" cy="400" r="1.5"/>
+    <circle cx="164" cy="404" r="1.5"/>
+    <circle cx="628" cy="300" r="1.5"/>
+  </g>
+
+  <g stroke="#ffffff" stroke-opacity="0.5" stroke-width="2.5" stroke-linecap="round">
+    <line x1="400" y1="280" x2="364" y2="172"/>
+    <line x1="400" y1="280" x2="597" y2="242"/>
+    <line x1="400" y1="280" x2="505" y2="375"/>
+    <line x1="400" y1="280" x2="218" y2="335"/>
+    <line x1="400" y1="280" x2="218" y2="225"/>
+  </g>
+
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="382" cy="226" r="4"/>
+    <circle cx="498.5" cy="261" r="4"/>
+    <circle cx="452.5" cy="327.5" r="4"/>
+    <circle cx="309" cy="307.5" r="4"/>
+    <circle cx="309" cy="252.5" r="4"/>
+  </g>
+
+  <g>
+    <circle cx="364" cy="172" r="18" fill="#ffffff" opacity="0.95"/>
+    <circle cx="364" cy="172" r="5" fill="#2563eb"/>
+
+    <circle cx="597" cy="242" r="18" fill="#ffffff" opacity="0.95"/>
+    <circle cx="597" cy="242" r="5" fill="#7c3aed"/>
+
+    <circle cx="505" cy="375" r="18" fill="#ffffff" opacity="0.95"/>
+    <circle cx="505" cy="375" r="5" fill="#2563eb"/>
+
+    <circle cx="218" cy="335" r="18" fill="#ffffff" opacity="0.95"/>
+    <circle cx="218" cy="335" r="5" fill="#7c3aed"/>
+
+    <circle cx="218" cy="225" r="18" fill="#ffffff" opacity="0.95"/>
+    <circle cx="218" cy="225" r="5" fill="#2563eb"/>
+  </g>
+
+  <g>
+    <circle cx="400" cy="280" r="54" fill="#ffffff" opacity="0.98"/>
+    <circle cx="400" cy="280" r="32" fill="none" stroke="#2563eb" stroke-opacity="0.45" stroke-width="4"/>
+    <circle cx="400" cy="280" r="14" fill="url(#coreGrad)"/>
+  </g>
+
+  <rect x="160" y="470" width="480" height="18" rx="9" fill="#ffffff" opacity="0.22"/>
+  <rect x="240" y="510" width="320" height="18" rx="9" fill="#ffffff" opacity="0.16"/>
 </svg>
